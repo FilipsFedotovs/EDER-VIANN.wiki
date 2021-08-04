@@ -10,7 +10,7 @@ Irrespective of the generation method the main subject of the study are the prod
 ## Emulsion Technology
 
 This project concerns a particular reconstruction of the physical events by using Emulsion Cloud Chamber (ECC) technology. This device acts as a 3-d camera that maps charged track trajectories by using a series of nuclear emulsion layers stacked together. One of the greatest advantages of this setup is the sub-micrometric position and milliradian angular resolution of the track hits which allows enables to disentangle production and decay vertices.
-However analysis of the data that comes from this detector is challenging due to the particular way this detector operates: it accumulates events by being exposed to the incoming particles over a long period of time which results in a high saturation of track hits in a given unit of volume. These hits and their corresponding tracks can come from different events but there is no explicit information in the actual data that would enable to separate them. 
+However analysis of the data that comes from this detector is challenging due to the particular way this detector operates: it accumulates events by being exposed to the incoming particles over a long period of time which results in a high saturation of track hits in a given unit of volume. These hits and their corresponding tracks can come from different events but there is no explicit tag in the actual data that would enable to separate them. 
 
 4.1 SND apparatus and track reconstruction in emulsion brick.
 SND or Scattering Neutrino Detector is an apparatus in SHiP experiment located between Active Muon Shield and HS and is serving the following purpose:
