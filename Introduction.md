@@ -1,4 +1,9 @@
-## Physics Motivation
+## Motivation
+
+With the discovery of Higgs boson, the Standard Model of Particle Physics has become one of the most established physical theories that provides an accurate description of the known particle properties and their interactions. However, Standard Model has its own limitations: it does not describe gravity and it cannot fully explain the observed phenomena such as neutrino masses, baryon asymmetry of the universe and the Dark Matter. This has stimulated a lot of theoretical research in order to develop models such as SUSY and νMSM that could provide a more complete description of the world by a number of physics theories such as SUSY and νMSM attempt to explain this phenomena by adding additional particles that are not part of SM.  The main focus of the high energy experimental physics has been to either validate or restrict the proposed theories by creating conditions in which predicted particles could appear and be reliably detected. Even finding any evidence of the SM violation could help refining the search strategy, but so far they have not been observed in experiments. experiments have only set the upper limits on acceptable properties of the hypothetical particles such as their masses and couplings. If the new particles do exist, they are either too massive or the process at which they are created is rare to be observed with the current experimental facilities. There are two main directions in which search for new physics can be continued: 
+•	Energy frontier – to increase the centre of mass energy in the collision event so the heavier particles could be created and detected.
+•	Intensity frontier - increase the rate of events where rare signatures could be observed with higher probability.
+
 
 4.1 SND apparatus and track reconstruction in emulsion brick.
 SND or Scattering Neutrino Detector is an apparatus in SHiP experiment located between Active Muon Shield and HS and is serving the following purpose:
