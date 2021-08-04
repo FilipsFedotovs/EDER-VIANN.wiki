@@ -1,4 +1,4 @@
-# Physics Motivation
+## Physics Motivation
 
 4.1 SND apparatus and track reconstruction in emulsion brick.
 SND or Scattering Neutrino Detector is an apparatus in SHiP experiment located between Active Muon Shield and HS and is serving the following purpose:
