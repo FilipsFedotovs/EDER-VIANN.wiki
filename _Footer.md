@@ -1,0 +1,1 @@
+1. R. Acquafredda et al., JINST 4, P04018 (2009).
